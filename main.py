@@ -129,3 +129,5 @@ async def delete_book(book_name: str):
 # Run requirements.txt: pip install -r requirements.txt
 # Run mongodb: brew services start mongodb-community@8.0
 # Stop mongodb: brew services stop mongodb-community@8.0
+
+print("Hello")
